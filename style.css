@@ -94,3 +94,36 @@ body {
     font-size: .75rem;
     letter-spacing: 0.1em;
 }
+
+@media (min-width: 60rem) {
+    .card {
+        max-width: 69.375rem;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .card-image {
+        order: 1;
+    }
+
+    .card-content {
+        align-content: space-between;
+        padding: 4rem 3.5rem 4rem 4.5rem;
+        text-align: start;
+    }
+
+    .card-text h1 {
+        font-size: 2.25rem;
+        line-height: 1.2;
+        margin-bottom: 1.5rem;
+    }
+
+    .card-text p {
+        max-width: 24rem;
+    }
+
+    .card-stats {
+        flex-direction: row;
+        justify-content: space-between;
+        max-width: 22rem;
+    }
+}
